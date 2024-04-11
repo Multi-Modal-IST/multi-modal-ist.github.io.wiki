@@ -2,5 +2,7 @@ Our list of publications is disseminated in this platform.
 
 ## Scientific Papers:
 Tiago Mota, Maria Rita Fonseca Verdelho, Diogo José Pereira Araújo, Alceu Bissoto, Carlos Santiago, Catarina Barata,
+
 **MMIST-ccRCC: A Real World Medical Dataset for the Development of Multi-Modal Systems**,
+
 Data Curation and Augmentation in Enhancing Medical Imaging Applications Workshop (non-archival) @CVPR 2024
