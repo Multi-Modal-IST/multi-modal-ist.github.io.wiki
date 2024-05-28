@@ -15,4 +15,4 @@ is still a very challenging task. The ongoing research on this topic has led to 
   | Test  | 121 | 59 | 13| 121| 101 | 121 |
   | Total | 618 | 248 | 48 | 618 | 462 | 618 |
   
-[Access the MMIST-ccRCC Dataset here!](https://ulisboa-my.sharepoint.com/personal/ist158472_tecnico_ulisboa_pt/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fist158472%5Ftecnico%5Fulisboa%5Fpt%2FDocuments%2FMMIST%2FMMIST%2DccRCC&ga=1)
+[Access the MMIST-ccRCC Dataset here!](https://multi-modal-ist.github.io/datasets/ccRCC/)
