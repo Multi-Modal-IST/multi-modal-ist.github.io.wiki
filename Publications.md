@@ -10,3 +10,11 @@ Data Curation and Augmentation in Enhancing Medical Imaging Applications Worksho
 [Dataset MMIST-ccRCC available here!](https://github.com/Multi-Modal-IST-MMIST/MMIST.github.io/wiki/Dataset)
 
 [Paper available here!](https://arxiv.org/html/2405.01658v1)
+
+
+## Scientific Papers:
+Rita Pereira, Maria Rita Fonseca Verdelho, Catarina Barata, Carlos Santiago
+
+The Role of Graph-based MIL and Interventional Training in the Generalization of WSI Classifiers Accepted for ML4H 2024
+
+[Paper available here!](https://arxiv.org/pdf/2501.19048)
